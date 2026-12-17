@@ -1321,35 +1321,169 @@ form hr {
     color: #ffffff;
 }
 
+/* Tablet Responsive */
+@media (max-width: 768px) {
 
-/* ===== RESPONSIVE IMPROVEMENTS ===== */
+    .header {
+        padding: 15px 0;
+    }
 
-/* Tablet */
-@media screen and (max-width: 1024px) {
-
-    .section1,
-    .about-section,
-    .feature,
-    .sutdent-section {
+    .header .flex {
+        flex-direction: column;
         gap: 20px;
     }
 
+    .logo {
+        font-size: 25px;
+    }
+
+    .navbar ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar a {
+        font-size: 14px;
+    }
+
+    .header-btn,
+    .header-btn1 {
+        padding: 10px 15px;
+    }
+
+}
+
+
+/* =========================
+   TABLET RESPONSIVE
+   ========================= */
+
+@media (max-width: 768px) {
+
+    /* HEADER / NAVBAR */
+    .header {
+        padding: 15px 0;
+    }
+
+    .header .flex {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* COMMON CONTAINERS */
+    .container,
+    .section1,
     .section2,
     .section3,
+    .section4-home,
+    .section5,
+    .about-section,
+    .about-section2 {
+        width: 90%;
+    }
+
+    /* HOME HERO SECTION */
+    .section1 {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .text1,
+    .img1 {
+        width: 100%;
+    }
+
+    .text1 h1 {
+        font-size: 32px;
+    }
+
+    #img1 {
+        height: 350px;
+    }
+
+    /* FEATURE CARDS */
+    .section2 {
+        flex-wrap: wrap;
+    }
+
+    .section2 .box-1,
+    .section2 .box-2,
+    .section2 .box-3,
+    .section2 .box-4 {
+        width: 47%;
+    }
+
+    /* ABOUT SECTION */
+    .about-section {
+        flex-direction: column;
+    }
+
+    .about-image,
+    .about-content {
+        width: 100%;
+    }
+
+    .about-image img {
+        height: 400px;
+    }
+
+    /* ABOUT BOXES */
     .about-section2 {
         flex-wrap: wrap;
     }
 
-    .section2 > div,
-    .section3 > div,
-    .about-section2 > div {
-        width: 48%;
+    .about-section2 div {
+        flex: 1 1 45%;
     }
 
-    .section4 > div {
-        width: 48%;
+    /* SECTION 3 CARDS */
+    .section3 {
+        flex-wrap: wrap;
     }
 
+    .section3 .box-1,
+    .section3 .box-2,
+    .section3 .box-3,
+    .section3 .box-4 {
+        width: 47%;
+    }
+
+    .vission,
+    .mission {
+        flex: 1 1 45%;
+    }
+
+    /* SECTION 4 */
+    .section4 div {
+        width: 47%;
+    }
+
+    /* FEATURE SECTION */
+    .feature {
+        flex-direction: column;
+    }
+
+    .feature .image1,
+    .contant {
+        width: 100%;
+    }
+
+    .feature .image1 img {
+        height: 350px;
+    }
+
+    /* SECTION 5 CARDS */
     .section5 .flex {
         flex-wrap: wrap;
     }
@@ -1358,95 +1492,297 @@ form hr {
     .section5 .card1,
     .section5 .card2,
     .section5 .card3 {
+        width: 47%;
+        height: auto;
+    }
+
+    /* LEADERSHIP */
+    .leader-image {
+        flex-direction: column;
+    }
+
+    .leader-img,
+    .leader-content {
+        width: 100%;
+    }
+
+    .leader-img {
+        height: 350px;
+    }
+
+    .Faculty-card {
+        flex-wrap: wrap;
+    }
+
+    .Faculty {
         width: 48%;
     }
 
-    .leader-image {
-        align-items: center;
+    /* STUDENT SECTION */
+    .sutdent-section {
+        flex-direction: column;
+        gap: 25px;
     }
 
-    .leader-content {
-        width: 55%;
+    .student-contant,
+    .student-right {
+        width: 100%;
+    }
+
+    #student-img {
+        margin-left: 0;
+    }
+
+    /* STUDENT BOXES */
+    .student-box {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+    }
+
+    .top-heading {
+        width: fit-content;
+        margin: auto;
+    }
+
+    /* SLIDER */
+    .img-slider {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    /* CONTACT */
+    .contact-card {
+        flex-wrap: wrap;
     }
 
     .contact-card .card-1,
     .contact-form {
-        width: 50%;
-    }
-}
-
-
-/* Mobile */
-@media screen and (max-width: 768px) {
-
-    body {
-        overflow-x: hidden;
+        width: 100%;
     }
 
-    .section1,
-    .about-section,
-    .feature,
-    .sutdent-section,
-    .leader-image,
     .form-section {
         flex-direction: column;
-    }
-
-    .section1,
-    .about-section,
-    .section2,
-    .section3,
-    .about-section2,
-    .section4,
-    .section5,
-    .sutdent-section {
-        width: 90%;
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    .text1,
-    .img1,
-    .about-image,
-    .about-content,
-    .feature .image1,
-    .contant,
-    .student-contant,
-    .student-right,
-    .leader-content {
-        width: 100%;
-    }
-
-    #img1,
-    .about-image img,
-    .about-slider,
-    .feature .image1 img,
-    .leader-img,
-    #student-img {
-        width: 100%;
-        height: 280px;
         margin-left: 0;
+        padding: 15px;
     }
 
+    .conatct-image,
+    .contact-form {
+        width: 100%;
+    }
+
+    #img {
+        height: 300px;
+    }
+
+    input,
+    textarea {
+        width: 100%;
+    }
+
+    /* LOGIN */
+    .login-container {
+        width: 100%;
+    }
+
+    .login-left,
+    .login-right {
+        padding: 30px 20px;
+    }
+
+    /* REGISTRATION */
+    .registration-container {
+        width: 95%;
+    }
+
+    /* EVENTS */
+    .event-section {
+        width: 90%;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* FOOTER */
+    .footer-container {
+        flex-wrap: wrap;
+    }
+
+    .footer-box {
+        width: 47%;
+    }
+
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+   ========================= */
+
+@media (max-width: 576px) {
+
+    /* HEADER / NAVBAR */
+    .header {
+        padding: 15px 0;
+    }
+
+    .header .flex {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+    }
+
+    .header-btn,
+    .header-btn1 {
+        padding: 9px 12px;
+        margin: 5px;
+    }
+
+    /* COMMON CONTAINERS */
+    .container,
+    .section1,
     .section2,
     .section3,
+    .section4-home,
+    .section5,
+    .about-section,
     .about-section2 {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    /* HOME HERO */
+    .section1 {
         flex-direction: column;
         gap: 20px;
     }
 
-    .section2 > div,
-    .section3 > div,
-    .about-section2 > div,
-    .section4 > div {
+    .text1,
+    .img1 {
         width: 100%;
     }
 
-    .section4 {
-        display: flex;
+    .text1 h1 {
+        font-size: 27px;
+    }
+
+    .text1 p {
+        font-size: 15px;
+    }
+
+    #img1 {
+        height: 250px;
+    }
+
+    /* FEATURE CARDS */
+    .section2 {
         flex-direction: column;
     }
 
+    .section2 .box-1,
+    .section2 .box-2,
+    .section2 .box-3,
+    .section2 .box-4 {
+        width: 100%;
+    }
+
+    /* ABOUT SECTION */
+    .about-section {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .about-image,
+    .about-content {
+        width: 100%;
+    }
+
+    .about-image img {
+        height: 280px;
+    }
+
+    .about-content h1 {
+        font-size: 27px;
+    }
+
+    /* ABOUT BOXES */
+    .about-section2 {
+        flex-direction: column;
+    }
+
+    .about-section2 div,
+    .about-section2 .box-1,
+    .about-section2 .box-2,
+    .about-section2 .box-3,
+    .about-section2 .box-4 {
+        width: 100%;
+    }
+
+    /* SECTION 3 */
+    .section3 {
+        flex-direction: column;
+    }
+
+    .section3 .box-1,
+    .section3 .box-2,
+    .section3 .box-3,
+    .section3 .box-4 {
+        width: 100%;
+    }
+
+    .vission,
+    .mission {
+        width: 100%;
+    }
+
+    /* SECTION 4 */
+    .section4 {
+        width: 90%;
+        flex-direction: column;
+    }
+
+    .section4 div {
+        width: 100%;
+    }
+
+    /* FEATURE SECTION */
+    .feature {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .feature .image1,
+    .contant {
+        width: 100%;
+    }
+
+    .feature .image1 img {
+        height: 250px;
+    }
+
+    .contant h1 {
+        font-size: 26px;
+    }
+
+    .section4-home .btn {
+        flex-direction: column;
+    }
+
+    .title1 {
+        width: 100%;
+    }
+
+    /* SECTION 5 CARDS */
     .section5 .flex {
         flex-direction: column;
     }
@@ -1459,9 +1795,18 @@ form hr {
         height: auto;
     }
 
+    /* LEADERSHIP */
     .leader-image {
-        width: 90%;
-        margin: auto;
+        flex-direction: column;
+    }
+
+    .leader-img,
+    .leader-content {
+        width: 100%;
+    }
+
+    .leader-img {
+        height: 250px;
     }
 
     .leader-content h1,
@@ -1471,38 +1816,109 @@ form hr {
     }
 
     .leader-btn {
-        margin-left: 0;
         flex-wrap: wrap;
+        margin-left: 0;
     }
 
+    .leader-btn1 {
+        width: 100%;
+    }
+
+    .Faculty-card {
+        flex-direction: column;
+    }
+
+    .Faculty {
+        width: 100%;
+    }
+
+    /* STUDENT SECTION */
+    .sutdent-section {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .student-contant,
+    .student-right {
+        width: 100%;
+    }
+
+    .student-contant h3 {
+        font-size: 25px;
+    }
+
+    #student-img {
+        width: 100%;
+        height: 250px;
+        margin-left: 0;
+    }
+
+    /* STUDENT BOXES */
     .student-box {
         grid-template-columns: 1fr;
         padding: 15px;
+        gap: 15px;
+    }
+
+    .student-box1 {
+        padding: 20px;
+    }
+
+    .student-box1 h1 {
+        font-size: 20px;
+    }
+
+    .student-ic {
+        font-size: 35px;
     }
 
     .top-heading {
-        width: auto;
-        max-width: 180px;
-        margin: 20px auto;
+        width: fit-content;
+        margin: auto;
     }
 
+    /* SLIDER */
     .img-slider {
         width: 100%;
         margin: 20px auto;
     }
 
+    /* CONTACT */
     .contact-card {
         flex-direction: column;
+        padding: 15px;
     }
 
     .contact-card .card-1,
-    .contact-form,
-    .conatct-image {
+    .contact-form {
         width: 100%;
     }
 
+    .contact-card .card-1 {
+        padding: 20px;
+    }
+
+    .contact-ic {
+        margin-left: 0;
+    }
+
     .form-section {
+        flex-direction: column;
         margin: 20px 0;
+        padding: 15px;
+    }
+
+    .conatct-image,
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-form {
+        margin-left: 0;
+    }
+
+    #img {
+        height: 220px;
     }
 
     input,
@@ -1510,87 +1926,112 @@ form hr {
         width: 100%;
     }
 
+    button {
+        width: 100%;
+    }
+
+    /* LOGIN */
+    .login-container {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .login-left,
+    .login-right {
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+    .login-left h1 {
+        font-size: 25px;
+    }
+
+    .login-right h2 {
+        font-size: 24px;
+    }
+
+    .login-options {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    /* REGISTRATION */
+    .registration-page {
+        padding: 20px 10px;
+    }
+
+    .registration-container {
+        width: 100%;
+        padding: 20px 15px;
+    }
+
+    .registration-header h1 {
+        font-size: 25px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .form-group {
+        width: 100%;
+    }
+
+    .registration-buttons {
+        flex-direction: column;
+    }
+
+    .register-btn,
+    .reset-btn {
+        width: 100%;
+    }
+
+    /* EVENTS */
+    .event-section {
+        width: 92%;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .event-img {
+        height: 200px;
+    }
+
+    .event-content h2 {
+        font-size: 20px;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding: 30px 20px 15px;
+    }
+
     .footer-container {
         flex-direction: column;
+        gap: 25px;
     }
 
     .footer-box {
         width: 100%;
     }
 
-    .event-section {
-        grid-template-columns: 1fr;
+    .footer-box h2 {
+        font-size: 24px;
     }
 
-    .login-container {
-        width: 100%;
-        flex-direction: column;
+    .footer-bottom p {
+        font-size: 12px;
     }
 
-    .login-left,
-    .login-right {
-        width: 100%;
-    }
-
-    .registration-container {
-        width: 100%;
-    }
-
-    .form-row {
-        flex-direction: column;
-    }
-
-    .form-group {
-        width: 100%;
-    }
-}
-
-
-/* Small Mobile */
-@media screen and (max-width: 480px) {
-
-    .container {
-        width: 95%;
-    }
-
-    .logo {
-        font-size: 22px;
-    }
-
-    .text1 h1,
-    .about-content h1,
-    .contant h1 {
-        font-size: 25px;
-    }
-
-    .heading,
+    /* COMMON HEADINGS */
     .his,
-    #about,
-    .contact-section h1 {
-        font-size: 26px;
+    .heading {
+        font-size: 27px;
     }
 
-    .student-box1 {
-        padding: 18px;
+    #about {
+        font-size: 30px;
     }
 
-    .student-box1 h1 {
-        font-size: 19px;
-    }
-
-    .contact-card {
-        padding: 12px;
-    }
-
-    .contact-card .card-1 {
-        padding: 20px;
-    }
-
-    .registration-container {
-        padding: 18px;
-    }
-
-    .footer {
-        padding: 30px 20px 15px;
-    }
 }
