@@ -265,7 +265,7 @@ p {
     font-size: 15px;
 }
 
-/* FOOTER */
+
 .footer {
     background-color: #193456;
     color: white;
@@ -325,7 +325,7 @@ p {
     font-size: 14px;
 }
 
-/* HISTORY SECTION */
+
 .his {
     text-align: center;
     color: #193456;
@@ -382,7 +382,6 @@ hr {
     font-size: 14px;
 }
 
-/* FEATURED PROGRAMS */
 .section4-home {
     width: 90%;
     margin: 70px auto;
@@ -458,7 +457,6 @@ hr {
     margin-right: 5px;
 }
 
-/* SECTION 5 CARDS */
 .section5 {
     width: 90%;
     margin: 60px auto;
@@ -513,7 +511,6 @@ hr {
     border: 2px solid #c9364b;
 }
 
-/* Section 1 */
 
 .section1 {
     width: 90%;
@@ -595,7 +592,6 @@ hr {
     border-bottom: 4px solid #c9364b;
 }
 
-/* Section 3 */
 
 .section3 {
     width: 90%;
@@ -889,7 +885,6 @@ hr {
     gap: 30px;
     padding: 30px;
     justify-content: space-between;
-    /* width:50%; */
    
 }
 .contact-card .card-1{
@@ -996,96 +991,126 @@ button{
     color: #c9364b;
 }
 
-.login-container {
+
+.login-page {
+    background-color: #f4f6fb;
     min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    background: #f1f3f6;
-    padding: 20px;
+    padding: 30px;
+    font-family: Arial, sans-serif;
 }
 
-.login-box {
-    width: 400px;
-    background: white;
-    padding: 40px;
-    border-radius: 15px;
-    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+.login-container {
+    width: 850px;
+    display: flex;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
 }
 
-.login-box h1 {
-    text-align: center;
-    color: #193456;
-    font-size: 32px;
+.login-left {
+    width: 40%;
+    background-color: #253b80;
+    color: white;
+    padding: 50px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-left h1 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.login-left p {
+    line-height: 1.7;
+    color: #e0e5f5;
+}
+
+.login-right {
+    width: 60%;
+    padding: 45px 40px;
+}
+
+.login-right h2 {
+    color: #253b80;
+    font-size: 28px;
     margin-bottom: 10px;
 }
 
 .login-subtitle {
-    text-align: center;
     color: #777;
     margin-bottom: 30px;
 }
 
-.login-form {
+.login-group {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    margin-bottom: 22px;
 }
 
-.login-form label {
-    color: #193456;
-    font-weight: 600;
+.login-group label {
+    font-weight: bold;
+    margin-bottom: 9px;
+    color: #333;
 }
 
-.login-form input[type="email"],
-.login-form input[type="password"] {
-    width: 100%;
+.login-group input {
     padding: 13px;
     border: 1px solid #ccc;
-    border-radius: 7px;
-    font-size: 15px;
+    border-radius: 6px;
     outline: none;
-    box-sizing: border-box;
 }
 
-.login-form input:focus {
-    border-color: #c93116;
+.login-group input:focus {
+    border-color: #253b80;
 }
 
 .login-options {
     display: flex;
     justify-content: space-between;
-    font-size: 13px;
-    margin: 8px 0;
-}
-
-.login-options label {
-    display: flex;
     align-items: center;
-    gap: 5px;
-    font-weight: normal;
+    font-size: 13px;
+    margin-bottom: 25px;
 }
 
-.login-options a,
-.register-text a {
-    color: #c93116;
+.login-options a {
+    color: #253b80;
     text-decoration: none;
 }
 
-.login-btn {
+.login-button {
+    width: 100%;
     padding: 13px;
-    background: #c93116;
+    background-color: #253b80;
     color: white;
     border: none;
-    border-radius: 7px;
-    font-size: 17px;
-    margin-top: 10px;
-    margin-left: 100px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
 }
 
-.login-btn:hover {
-    background: #193456;
+.login-button:hover {
+    background-color: #17295e;
 }
+
+.signup-text {
+    text-align: center;
+    margin-top: 25px;
+    color: #666;
+    font-size: 14px;
+}
+
+.signup-text a {
+    color: #253b80;
+    font-weight: bold;
+    text-decoration: none;
+}
+
 
 .register-text {
     text-align: center;
@@ -1158,63 +1183,121 @@ button{
     font-weight: bold;
 }
 
+.registration-page {
+    background-color: #f4f6fb;
+    padding: 50px 20px;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
 
-.register-section {
-    width: 30%;
-    margin: 40px auto;
-    padding: 30px;
+.registration-container {
     background-color: white;
-    box-shadow: 0px 2px 10px lightgray;
-    border-radius: 10px;
+    width: 75%;
+    margin: auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
 }
 
-.register-section h1 {
+.registration-header {
     text-align: center;
-    color: #20364c;
+    margin-bottom: 35px;
 }
 
-.register-section p {
-    text-align: center;
-    color: gray;
+.registration-header h1 {
+    color: #253b80;
+    font-size: 32px;
+    margin-bottom: 10px;
 }
 
-.register-section label {
-    display: block;
-    margin-top: 15px;
-    margin-bottom: 5px;
+.registration-header p {
+    color: #777;
+}
+
+form h3 {
+    color: #253b80;
+    margin-bottom: 20px;
+    font-size: 21px;
+}
+
+.form-row {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
     font-weight: bold;
+    color: #333;
+    font-size: 14px;
 }
 
-.register-sectioninput,
-.register-section select {
-    width: 100%;
-    padding: 10px;
-    border: 1px solid lightgray;
-    border-radius: 5px;
-    box-sizing: border-box;
-}
-
-.register-section button {
-    width: 100%;
+.form-group input,
+.form-group select {
     padding: 12px;
-    margin-top: 20px;
-    background-color: #bd3d52;
-    color: white;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #253b80;
+}
+
+form hr {
     border: none;
-    border-radius: 5px;
-    font-size: 16px;
+    border-top: 1px solid #ddd;
+    margin: 30px 0;
+}
+
+.registration-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.register-btn,
+.reset-btn {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
     cursor: pointer;
 }
 
-.register-sectionbutton:hover {
-    background-color: #20364c;
+.register-btn {
+    background-color: #253b80;
+    color: white;
+}
+
+.register-btn:hover {
+    background-color: #17295e;
+}
+
+
+
+.login-text {
+    text-align: center;
+    margin-top: 25px;
+    color: #666;
 }
 
 .login-text a {
-    color: #bd3d52;
+    color: #253b80;
     text-decoration: none;
     font-weight: bold;
 }
+
 .tag{
     display: flex;
     justify-content: space-around;
@@ -1236,4 +1319,278 @@ button{
 .icon4:hover,.icon1:hover,.icon2:hover,.icon3:hover{
     background-color: #c93116;
     color: #ffffff;
+}
+
+
+/* ===== RESPONSIVE IMPROVEMENTS ===== */
+
+/* Tablet */
+@media screen and (max-width: 1024px) {
+
+    .section1,
+    .about-section,
+    .feature,
+    .sutdent-section {
+        gap: 20px;
+    }
+
+    .section2,
+    .section3,
+    .about-section2 {
+        flex-wrap: wrap;
+    }
+
+    .section2 > div,
+    .section3 > div,
+    .about-section2 > div {
+        width: 48%;
+    }
+
+    .section4 > div {
+        width: 48%;
+    }
+
+    .section5 .flex {
+        flex-wrap: wrap;
+    }
+
+    .section5 .card,
+    .section5 .card1,
+    .section5 .card2,
+    .section5 .card3 {
+        width: 48%;
+    }
+
+    .leader-image {
+        align-items: center;
+    }
+
+    .leader-content {
+        width: 55%;
+    }
+
+    .contact-card .card-1,
+    .contact-form {
+        width: 50%;
+    }
+}
+
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .section1,
+    .about-section,
+    .feature,
+    .sutdent-section,
+    .leader-image,
+    .form-section {
+        flex-direction: column;
+    }
+
+    .section1,
+    .about-section,
+    .section2,
+    .section3,
+    .about-section2,
+    .section4,
+    .section5,
+    .sutdent-section {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .text1,
+    .img1,
+    .about-image,
+    .about-content,
+    .feature .image1,
+    .contant,
+    .student-contant,
+    .student-right,
+    .leader-content {
+        width: 100%;
+    }
+
+    #img1,
+    .about-image img,
+    .about-slider,
+    .feature .image1 img,
+    .leader-img,
+    #student-img {
+        width: 100%;
+        height: 280px;
+        margin-left: 0;
+    }
+
+    .section2,
+    .section3,
+    .about-section2 {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .section2 > div,
+    .section3 > div,
+    .about-section2 > div,
+    .section4 > div {
+        width: 100%;
+    }
+
+    .section4 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .section5 .flex {
+        flex-direction: column;
+    }
+
+    .section5 .card,
+    .section5 .card1,
+    .section5 .card2,
+    .section5 .card3 {
+        width: 100%;
+        height: auto;
+    }
+
+    .leader-image {
+        width: 90%;
+        margin: auto;
+    }
+
+    .leader-content h1,
+    .leader-content h3,
+    .leader-content p {
+        margin-left: 0;
+    }
+
+    .leader-btn {
+        margin-left: 0;
+        flex-wrap: wrap;
+    }
+
+    .student-box {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .top-heading {
+        width: auto;
+        max-width: 180px;
+        margin: 20px auto;
+    }
+
+    .img-slider {
+        width: 100%;
+        margin: 20px auto;
+    }
+
+    .contact-card {
+        flex-direction: column;
+    }
+
+    .contact-card .card-1,
+    .contact-form,
+    .conatct-image {
+        width: 100%;
+    }
+
+    .form-section {
+        margin: 20px 0;
+    }
+
+    input,
+    textarea {
+        width: 100%;
+    }
+
+    .footer-container {
+        flex-direction: column;
+    }
+
+    .footer-box {
+        width: 100%;
+    }
+
+    .event-section {
+        grid-template-columns: 1fr;
+    }
+
+    .login-container {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .login-left,
+    .login-right {
+        width: 100%;
+    }
+
+    .registration-container {
+        width: 100%;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+
+    .form-group {
+        width: 100%;
+    }
+}
+
+
+/* Small Mobile */
+@media screen and (max-width: 480px) {
+
+    .container {
+        width: 95%;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .text1 h1,
+    .about-content h1,
+    .contant h1 {
+        font-size: 25px;
+    }
+
+    .heading,
+    .his,
+    #about,
+    .contact-section h1 {
+        font-size: 26px;
+    }
+
+    .student-box1 {
+        padding: 18px;
+    }
+
+    .student-box1 h1 {
+        font-size: 19px;
+    }
+
+    .contact-card {
+        padding: 12px;
+    }
+
+    .contact-card .card-1 {
+        padding: 20px;
+    }
+
+    .registration-container {
+        padding: 18px;
+    }
+
+    .footer {
+        padding: 30px 20px 15px;
+    }
 }
